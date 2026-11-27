@@ -1,0 +1,76 @@
+:root{
+  --bg:#F4F6F8; --surface:#FFFFFF; --text:#14181F; --muted:#556070;
+  --line:#D9DEE5; --accent:#2447F5; --accent-text:#FFFFFF; --tag:#E3F6EE; --tag-text:#0B6B4A;
+  --max:960px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10141B; --surface:#171C25; --text:#EEF1F5; --muted:#9AA6B6;
+    --line:#2A3240; --accent:#6C86FF; --accent-text:#10141B; --tag:#16322A; --tag-text:#6FE0B4;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10141B; --surface:#171C25; --text:#EEF1F5; --muted:#9AA6B6;
+  --line:#2A3240; --accent:#6C86FF; --accent-text:#10141B; --tag:#16322A; --tag-text:#6FE0B4;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:1.0625rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.site-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem max(1.25rem,calc((100% - var(--max))/2));background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:1.25rem;text-decoration:none}
+.nav{display:flex;align-items:center;gap:1.25rem}
+.nav a{text-decoration:none;color:var(--muted);font-weight:500}
+.nav a:hover,.nav a.active{color:var(--text)}
+.menu-btn{display:none}
+.menu-btn,.theme-btn{font:inherit;font-size:.9rem;color:var(--text);background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;cursor:pointer}
+
+main,.site-footer{max-width:var(--max);margin-inline:auto;padding-inline:1.25rem}
+
+.hero{padding:clamp(3.5rem,12vw,8rem) 0 clamp(3rem,8vw,5rem)}
+.hero h1{font-size:clamp(3.2rem,13vw,8.5rem);line-height:.95;font-weight:800;letter-spacing:-.03em}
+.hero-sub{max-width:34rem;margin-top:1.75rem;font-size:1.2rem;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.65rem 1.4rem;border:1.5px solid var(--text);border-radius:8px;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+.section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.section h2{font-size:1.75rem;font-weight:800;margin-bottom:1.5rem;letter-spacing:-.01em}
+.prose{max-width:38rem}
+.prose p+p{margin-top:1rem}
+
+.facts div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--muted)}
+.facts dd{font-weight:700}
+
+.courses{list-style:none;padding:0}
+.courses li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.courses h3{font-size:1.2rem}
+.courses p{color:var(--muted)}
+
+.project{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(1.25rem,4vw,2.25rem)}
+.project h3{font-size:1.6rem;line-height:1.25;margin-bottom:.75rem}
+.project p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin-top:1.25rem}
+.tags li{background:var(--tag);color:var(--tag-text);font-size:.9rem;font-weight:500;padding:.2rem .8rem;border-radius:999px}
+.project-shot{aspect-ratio:4/3;border:1.5px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted);overflow:hidden}
+.project-shot img{width:100%;height:100%;object-fit:cover}
+
+.contact{list-style:none;padding:0;margin-top:1rem;display:grid;gap:.4rem}
+.contact a{font-weight:700;text-underline-offset:4px}
+
+.site-footer{padding-block:2.5rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+
+@media (max-width:720px){
+  .menu-btn{display:inline-block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.25rem;background:var(--bg);border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .facts div,.courses li,.project{grid-template-columns:1fr}
+  .facts div{gap:.1rem}
+  .courses li{gap:.25rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

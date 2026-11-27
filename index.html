@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Cảnh Quân – Sinh viên Đại học Vinh</title>
+  <meta name="description" content="Portfolio của Nguyễn Cảnh Quân, sinh viên Trường Kỹ thuật và Công nghệ, Đại học Vinh.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Quân</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#truong">Trường</a>
+      <a href="#mon-hoc">Môn học</a>
+      <a href="#do-an">Đồ án</a>
+      <a href="#lien-he">Liên hệ</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Đổi giao diện sáng/tối">Sáng/Tối</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Nguyễn<br>Cảnh Quân</h1>
+      <p class="hero-sub">Sinh viên Trường Kỹ thuật và Công nghệ, Đại học Vinh. Đang học lập trình web, cơ sở dữ liệu, cấu trúc dữ liệu và giải thuật.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#do-an">Xem đồ án</a>
+        <a class="btn" href="#lien-he">Liên hệ</a>
+      </div>
+    </section>
+
+    <section id="gioi-thieu" class="section">
+      <h2>Giới thiệu</h2>
+      <div class="prose">
+        <p>Xin chào, mình là Quân. Mình đang học ngành công nghệ thông tin và thích biến những kiến thức trên lớp thành sản phẩm chạy được.</p>
+        <p>Hiện mình tập trung vào xây dựng website, thiết kế cơ sở dữ liệu và rèn tư duy giải thuật. Đồ án cá nhân đầu tiên của mình là một trang web cho thuê và bán sản phẩm.</p>
+      </div>
+    </section>
+
+    <section id="truong" class="section">
+      <h2>Trường đại học</h2>
+      <dl class="facts">
+        <div><dt>Trường</dt><dd>Trường Kỹ thuật và Công nghệ</dd></div>
+        <div><dt>Đại học</dt><dd>Đại học Vinh</dd></div>
+        <div><dt>Sinh viên</dt><dd>Nguyễn Cảnh Quân</dd></div>
+      </dl>
+    </section>
+
+    <section id="mon-hoc" class="section">
+      <h2>Môn học đang học</h2>
+      <ul class="courses">
+        <li>
+          <h3>Lập trình web</h3>
+          <p>HTML, CSS, JavaScript và cách xây dựng một trang web hoàn chỉnh.</p>
+        </li>
+        <li>
+          <h3>Cơ sở dữ liệu</h3>
+          <p>Thiết kế bảng, quan hệ giữa các bảng và truy vấn dữ liệu.</p>
+        </li>
+        <li>
+          <h3>Cấu trúc dữ liệu và giải thuật</h3>
+          <p>Cách tổ chức dữ liệu và chọn thuật toán phù hợp để giải bài toán.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="do-an" class="section">
+      <h2>Đồ án</h2>
+      <article class="project">
+        <div class="project-main">
+          <h3>Website cho thuê và bán sản phẩm</h3>
+          <p>Đồ án cá nhân: trang web cho phép đăng sản phẩm, xem chi tiết và lựa chọn thuê hoặc mua.</p>
+          <ul class="tags">
+            <li>Lập trình web</li>
+            <li>Cơ sở dữ liệu</li>
+          </ul>
+          <div class="hero-actions">
+            
+            <a class="btn primary" href="https://spiffy-kitten-69f6f2.netlify.app/" target="_blank" rel="noopener">Xem demo</a>
+            
+          </div>
+        </div>
+        <div class="project-shot" aria-hidden="true">
+            <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/eaelewkhgtt6qixakmos" alt="Giao diện website cho thuê và bán sản phẩm"> -->
+          <span>Ảnh dự án</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="lien-he" class="section">
+      <h2>Liên hệ</h2>
+      <p class="prose">Nếu muốn trao đổi về học tập hoặc dự án, bạn có thể liên hệ mình qua:</p>
+      <ul class="contact">
+        <li><a href="Helfg1334@gmail.com">email@example.com</a></li>
+        <li><a href="https://github.com/cosmos-bingoo" target="_blank" rel="noopener">github.com/ten-github</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nguyễn Cảnh Quân</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
